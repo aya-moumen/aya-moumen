@@ -21,7 +21,7 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
 <table>
   <tr>
     <td width="50%"><img src="assets/project-climate.svg" alt="Morocco Climate and Water: Big Data platform built with Hadoop, Spark, Hive, Kafka and Airflow" width="100%"></td>
-    <td width="50%"><img src="assets/project-port.svg" alt="Port Congestion Analytics: streaming pipeline built with Kafka, Spark, Cassandra, MLlib and Grafana" width="100%"></td>
+    <td width="50%"><a href="https://github.com/aya-moumen/port-congestion-analytics"><img src="assets/project-port.svg" alt="Port Congestion Analytics: streaming pipeline built with Kafka, Spark, Cassandra, MLlib and Grafana. Opens the project page" width="100%"></a></td>
   </tr>
   <tr>
     <td valign="top">
@@ -32,7 +32,7 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
     </td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/project-pfe.svg" alt="AI Admission File Audit Platform: final-year project built with Next.js, Supabase, Mistral OCR and Gemini" width="100%"></td>
+    <td width="50%"><a href="https://github.com/aya-moumen/ai-admission-audit-platform"><img src="assets/project-pfe.svg" alt="AI Admission File Audit Platform: final-year project built with Next.js, Supabase, Mistral OCR and Gemini. Opens the project page" width="100%"></a></td>
     <td width="50%"><img src="assets/project-stoppages.svg" alt="Stoppage Tracking and Prediction: OCP technical internship with Power Apps and machine learning" width="100%"></td>
   </tr>
   <tr>
@@ -44,12 +44,12 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
     </td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/ayamoumen493-collab/ocp-laverie-assistant"><img src="assets/project-ocp.svg" alt="OCP Laverie Assistant: AI virtual assistant built with Next.js, Llama 3.1 and Groq. Opens the project page" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/aya-moumen/ocp-laverie-assistant"><img src="assets/project-ocp.svg" alt="OCP Laverie Assistant: AI virtual assistant built with Next.js, Llama 3.1 and Groq. Opens the project page" width="100%"></a></td>
     <td width="50%"><img src="assets/project-maze.svg" alt="Maze Game: object-oriented desktop game in Java Swing" width="100%"></td>
   </tr>
 </table>
 
-<sub>🔒 Most repositories are private (academic and internship work). Code and documentation are available on request. The <a href="https://github.com/ayamoumen493-collab/ocp-laverie-assistant">OCP Laverie Assistant</a> showcase is public.</sub>
+<sub>👉 Click a card marked <b>Public showcase</b> to open its project page: <a href="https://github.com/aya-moumen/ai-admission-audit-platform">AI Admission File Audit Platform</a> · <a href="https://github.com/aya-moumen/port-congestion-analytics">Port Congestion Analytics</a> · <a href="https://github.com/aya-moumen/ocp-laverie-assistant">OCP Laverie Assistant</a>. The source code stays private (academic and internship work) and is available on request.</sub>
 
 <details>
 <summary><b>📸 Screenshots: OCP Laverie Assistant</b></summary>

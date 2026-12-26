@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/aya-moumen-4771372a3"><img src="https://img.shields.io/badge/LinkedIn-Aya%20Moumen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ayamoumen493@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0B1220?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-3--month%20internship%20·%20Data%20%2F%20AI-2DD4BF?style=for-the-badge&labelColor=0B1220" alt="Open to a 3-month internship in Data / AI">
+  <img src="https://img.shields.io/badge/Available%20from%20April%202027-3--month%20internship%20·%20Data%20%2F%20AI-2DD4BF?style=for-the-badge&labelColor=0B1220" alt="Available from April 2027 for a 3-month internship in Data / AI">
 </p>
 
 ## 👋 About me
@@ -11,9 +11,10 @@
 I'm a **Data Science student** at the Higher School of Technology of El Kelaa des Sraghna (ESTK), Cadi Ayyad University, Morocco.
 I like building **complete data pipelines**: collecting raw data, cleaning it at scale, modeling it, and turning it into dashboards people can use.
 
-- 🔭 Recently built two end-to-end **Big Data platforms** with Spark, Kafka, Hadoop and Cassandra
-- 🤖 Built an **AI chatbot for maintenance technicians** during my internship at **OCP Group**
-- 🎯 Looking for a **3-month internship** in Data Science, Data Engineering or AI
+- 🏭 **Two internships at OCP Group** (Benguerir): an ML model that predicts the cause of production stoppages, and an AI chatbot for maintenance technicians
+- 🎓 **Final-year project:** an AI platform that reads and audits student admission files (90% of documents classified correctly)
+- 🔭 Built two end-to-end **Big Data platforms** with Spark, Kafka, Hadoop and Cassandra
+- 🎯 Looking for a **3-month internship** in Data Science, Data Engineering or AI, **available from April 2027**
 
 ## 🚀 Featured projects
 
@@ -31,12 +32,24 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
     </td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/project-ocp.svg" alt="OCP Laverie Assistant: AI virtual assistant built with Next.js, Llama 3.1 and Groq" width="100%"></td>
+    <td width="50%"><img src="assets/project-pfe.svg" alt="AI Admission File Audit Platform: final-year project built with Next.js, Supabase, Mistral OCR and Gemini" width="100%"></td>
+    <td width="50%"><img src="assets/project-stoppages.svg" alt="Stoppage Tracking and Prediction: OCP technical internship with Power Apps and machine learning" width="100%"></td>
+  </tr>
+  <tr>
+    <td valign="top">
+      Classifies 7 types of documents (ID card, baccalaureate, transcripts…), extracts fields in French and Arabic, matches them with the official student list and flags incomplete or suspicious files. OCR fallback chain (Mistral → Groq → Gemini → Tesseract.js), audit log, PDF certificates, 28 unit tests. Built alone, end to end.
+    </td>
+    <td valign="top">
+      Built during my technical internship at OCP Benguerir: a Power Apps application to record and follow production stoppages, and a machine learning model trained on this history to predict the cause of a stoppage.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ayamoumen493-collab/ocp-laverie-assistant"><img src="assets/project-ocp.svg" alt="OCP Laverie Assistant: AI virtual assistant built with Next.js, Llama 3.1 and Groq. Opens the project page" width="100%"></a></td>
     <td width="50%"><img src="assets/project-maze.svg" alt="Maze Game: object-oriented desktop game in Java Swing" width="100%"></td>
   </tr>
 </table>
 
-<sub>🔒 These repositories are private (academic and internship work). Code and documentation are available on request.</sub>
+<sub>🔒 Most repositories are private (academic and internship work). Code and documentation are available on request. The <a href="https://github.com/ayamoumen493-collab/ocp-laverie-assistant">OCP Laverie Assistant</a> showcase is public.</sub>
 
 <details>
 <summary><b>📸 Screenshots: OCP Laverie Assistant</b></summary>
@@ -86,12 +99,15 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
 <img src="https://img.shields.io/badge/Power%20BI-0B1220?style=flat-square" alt="Power BI">
 <img src="https://img.shields.io/badge/Grafana-0B1220?style=flat-square&logo=grafana&logoColor=2DD4BF" alt="Grafana">
 <img src="https://img.shields.io/badge/Excel%20%2F%20Power%20Query-0B1220?style=flat-square" alt="Excel and Power Query">
+<img src="https://img.shields.io/badge/Power%20Apps-0B1220?style=flat-square" alt="Power Apps">
+<img src="https://img.shields.io/badge/Supabase-0B1220?style=flat-square&logo=supabase&logoColor=2DD4BF" alt="Supabase">
 
 **Apps & tools**
 <br>
 <img src="https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=38BDF8" alt="React">
 <img src="https://img.shields.io/badge/Next.js-0B1220?style=flat-square&logo=nextdotjs&logoColor=38BDF8" alt="Next.js">
 <img src="https://img.shields.io/badge/Node.js-0B1220?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js">
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript">
 <img src="https://img.shields.io/badge/FastAPI-0B1220?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI">
 <img src="https://img.shields.io/badge/Streamlit-0B1220?style=flat-square&logo=streamlit&logoColor=38BDF8" alt="Streamlit">
 <img src="https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker">
@@ -101,7 +117,10 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
 
 ## 💼 Experience
 
-**Intern · OCP Group, Benguerir — IROC team (Integrated Remote Operation Center)** — *Summer 2025*<br>
+**Technical Intern · OCP Group, Benguerir** — *April – June 2026*<br>
+Built a Power Apps application to track production stoppages and a machine learning model that predicts the cause of a stoppage.
+
+**Initiation Intern · OCP Group, Benguerir — IROC team (Integrated Remote Operation Center)** — *July – August 2025*<br>
 Built *OCP Laverie Assistant*, an AI chatbot that helps laundry technicians find technical information and fixes during breakdowns, based on the site's official manuals and procedures (Next.js, React, Llama 3.1, Groq).
 
 **Team Leader & Communication · Jeunes Leaders Marocains (JLM), ESTK** — *Volunteer*<br>
@@ -110,7 +129,8 @@ Lead a student team and manage the club's communication.
 ## 🎓 Education
 
 **Bachelor in Data Science** — ESTK, Cadi Ayyad University · *2026 – 2027 (in progress)*<br>
-**DUT in Data Engineering** — ESTK, Cadi Ayyad University · *2024 – 2026*
+**DUT in Data Engineering** — ESTK, Cadi Ayyad University · *2024 – 2026*<br>
+Final-year project: AI platform for managing and auditing admission files (defended in June 2026)
 
 ## 🌍 Languages
 

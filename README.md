@@ -1,6 +1,7 @@
 <img src="assets/banner.svg" alt="Aya Moumen, Data Science student, Bachelor in Data Science at ESTK, Cadi Ayyad University. Data pipeline: Kafka, Spark, HDFS and Cassandra, Grafana and React" width="100%">
 
 <p align="center">
+  <a href="https://aya-moumen.vercel.app"><img src="https://img.shields.io/badge/Portfolio-aya--moumen.vercel.app-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/aya-moumen-4771372a3"><img src="https://img.shields.io/badge/LinkedIn-Aya%20Moumen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ayamoumen493@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0B1220?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Available%20from%20April%202027-3--month%20internship%20·%20Data%20%2F%20AI-2DD4BF?style=for-the-badge&labelColor=0B1220" alt="Available from April 2027 for a 3-month internship in Data / AI">
@@ -138,4 +139,4 @@ Arabic · French · English
 
 ---
 
-<p align="center"><sub>Let's connect: <a href="https://www.linkedin.com/in/aya-moumen-4771372a3">LinkedIn</a> · <a href="mailto:ayamoumen493@gmail.com">ayamoumen493@gmail.com</a></sub></p>
+<p align="center"><sub>Let's connect: <a href="https://aya-moumen.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/aya-moumen-4771372a3">LinkedIn</a> · <a href="mailto:ayamoumen493@gmail.com">ayamoumen493@gmail.com</a></sub></p>
